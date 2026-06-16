@@ -1,0 +1,42 @@
+<Window x:Class="neiro.ClientWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Клиент" Height="450" Width="800">
+    <Grid Margin="10">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="16*"/>
+            <ColumnDefinition Width="179*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10" Grid.ColumnSpan="2">
+            <Label>Процедура:</Label>
+            <ComboBox x:Name="ProceduresCombo" Width="120" Margin="8,0" DisplayMemberPath="Название" SelectedValuePath="Ид_процедуры" IsTextSearchEnabled="True" IsEditable="True" SelectionChanged="ProceduresCombo_SelectionChanged"/>
+            <Label Margin="8,0,0,0">Работник:</Label>
+            <ComboBox x:Name="WorkersCombo" Width="120" Margin="8,0" DisplayMemberPath="Фамилия" SelectedValuePath="Ид_работника" SelectionChanged="WorkersCombo_SelectionChanged" IsTextSearchEnabled="True" IsEditable="True"/>
+            <Label Margin="8,0,0,0">Дата:</Label>
+            <DatePicker x:Name="AppointmentDatePicker" Width="120" Margin="8,0"/>
+            <TextBox x:Name="AppointmentTimeText" Width="50" Margin="8,0" VerticalContentAlignment="Center"/>
+            <Button Content="Записаться" Click="BookButton_Click" Margin="8,0"/>
+        </StackPanel>
+        <Grid Grid.Row="1" Grid.ColumnSpan="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition Width="0.15*"></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <DataGrid x:Name="MyAppointmentsGrid" AutoGenerateColumns="False" IsReadOnly="True">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Дата" Binding="{Binding Дата_время_начала, StringFormat={}{0:dd.MM.yyyy HH:mm}}" Width="*"/>
+                    <DataGridTextColumn Header="Процедура" Binding="{Binding Название}" Width="*"/>
+                    <DataGridTextColumn Header="Работник" Binding="{Binding Работник}" Width="*"/>
+                    <DataGridTextColumn Header="Статус" Binding="{Binding Статус}" Width="*"/>
+                </DataGrid.Columns>
+            </DataGrid>
+            <Border BorderBrush="Gray" BorderThickness="1" Height="75" Width="75" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Column="1">
+                <Image x:Name="QrCodeImage"/>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>

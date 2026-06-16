@@ -1,0 +1,24 @@
+<Window x:Class="neiro.AdminWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Админ" Height="450" Width="800">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition />
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal" Grid.Row="0" Margin="0,0,0,8">
+            <Label VerticalAlignment="Center">Поиск:</Label>
+            <TextBox x:Name="SearchText" Width="250" Margin="8,0,0,0" VerticalAlignment="Center" TextChanged="SearchText_TextChanged"/>
+        </StackPanel>
+        <DataGrid x:Name="ClientsGrid" Grid.Row="1" Margin="0,0,0,8" AutoGenerateColumns="False" IsReadOnly="True" MouseDoubleClick="ClientsGrid_MouseDoubleClick">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Фамилия" Binding="{Binding Фамилия}" Width="*" />
+                <DataGridTextColumn Header="Имя" Binding="{Binding Имя}" Width="*" />
+                <DataGridTextColumn Header="Отчество" Binding="{Binding Отчество}" Width="*" />
+            </DataGrid.Columns>
+        </DataGrid>
+        <Button Content="Создать клиента" Click="CreateClient_Click" Width="140" Grid.Row="2" HorizontalAlignment="Center"/>
+    </Grid>
+</Window>

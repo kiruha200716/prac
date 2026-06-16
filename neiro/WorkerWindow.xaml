@@ -1,0 +1,20 @@
+<Window x:Class="neiro.WorkerWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Работник" Height="450" Width="800">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Grid.Row="0" Margin="0,0,0,8">
+            <Label VerticalAlignment="Center">Фильтр по статусу:</Label>
+            <ComboBox x:Name="StatusFilterCombo" Width="200" Margin="8,0,0,0" DisplayMemberPath="Название" SelectedValuePath="Ид_статуса" SelectionChanged="StatusFilter_SelectionChanged"/>
+        </StackPanel>
+
+        <DataGrid x:Name="AppointmentsGrid" Grid.Row="1" AutoGenerateColumns="False" IsReadOnly="True"/>
+        <Button Grid.Row="2" Content="Пометить выполненной" Width="160" HorizontalAlignment="Center" Margin="0,8,0,0" Click="MarkDone_Click"/>
+    </Grid>
+</Window>

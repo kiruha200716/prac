@@ -1,0 +1,132 @@
+F:\neiro\neiro\bin\Debug\neiro.exe.config
+F:\neiro\neiro\bin\Debug\neiro.exe
+F:\neiro\neiro\bin\Debug\neiro.pdb
+F:\neiro\neiro\obj\Debug\neiro.csproj.AssemblyReference.cache
+F:\neiro\neiro\obj\Debug\AdminWindow.baml
+F:\neiro\neiro\obj\Debug\ClientWindow.baml
+F:\neiro\neiro\obj\Debug\CreateClientWindow.baml
+F:\neiro\neiro\obj\Debug\WorkerWindow.baml
+F:\neiro\neiro\obj\Debug\AdminWindow.g.cs
+F:\neiro\neiro\obj\Debug\ClientWindow.g.cs
+F:\neiro\neiro\obj\Debug\CreateClientWindow.g.cs
+F:\neiro\neiro\obj\Debug\MainWindow.g.cs
+F:\neiro\neiro\obj\Debug\WorkerWindow.g.cs
+F:\neiro\neiro\obj\Debug\App.g.cs
+F:\neiro\neiro\obj\Debug\neiro_MarkupCompile.cache
+F:\neiro\neiro\obj\Debug\neiro_MarkupCompile.lref
+F:\neiro\neiro\obj\Debug\MainWindow.baml
+F:\neiro\neiro\obj\Debug\neiro.g.resources
+F:\neiro\neiro\obj\Debug\neiro.Properties.Resources.resources
+F:\neiro\neiro\obj\Debug\neiro.csproj.GenerateResource.cache
+F:\neiro\neiro\obj\Debug\neiro.csproj.CoreCompileInputs.cache
+F:\neiro\neiro\obj\Debug\neiro.exe
+F:\neiro\neiro\obj\Debug\neiro.pdb
+E:\neiro\neiro\obj\Debug\neiro.csproj.AssemblyReference.cache
+E:\neiro\neiro\obj\Debug\neiro.csproj.SuggestedBindingRedirects.cache
+E:\neiro\neiro\obj\Debug\AdminWindow.baml
+E:\neiro\neiro\obj\Debug\ClientWindow.baml
+E:\neiro\neiro\obj\Debug\CreateClientWindow.baml
+E:\neiro\neiro\obj\Debug\WorkerWindow.baml
+E:\neiro\neiro\obj\Debug\AdminWindow.g.cs
+E:\neiro\neiro\obj\Debug\ClientWindow.g.cs
+E:\neiro\neiro\obj\Debug\CreateClientWindow.g.cs
+E:\neiro\neiro\obj\Debug\MainWindow.g.cs
+E:\neiro\neiro\obj\Debug\WorkerWindow.g.cs
+E:\neiro\neiro\obj\Debug\App.g.cs
+E:\neiro\neiro\obj\Debug\neiro_MarkupCompile.cache
+E:\neiro\neiro\obj\Debug\neiro_MarkupCompile.lref
+E:\neiro\neiro\obj\Debug\neiro.exe
+E:\neiro\neiro\obj\Debug\neiro.pdb
+E:\neiro\neiro\bin\Debug\neiro.exe.config
+E:\neiro\neiro\bin\Debug\neiro.exe
+E:\neiro\neiro\bin\Debug\neiro.pdb
+E:\neiro\neiro\obj\Debug\MainWindow.baml
+E:\neiro\neiro\obj\Debug\neiro.g.resources
+E:\neiro\neiro\obj\Debug\neiro.Properties.Resources.resources
+E:\neiro\neiro\obj\Debug\neiro.csproj.GenerateResource.cache
+E:\neiro\neiro\obj\Debug\neiro.csproj.CoreCompileInputs.cache
+F:\курсовая\neiro\neiro\obj\Debug\neiro.csproj.AssemblyReference.cache
+F:\курсовая\neiro\neiro\obj\Debug\AdminWindow.baml
+F:\курсовая\neiro\neiro\obj\Debug\ClientWindow.baml
+F:\курсовая\neiro\neiro\obj\Debug\CreateClientWindow.baml
+F:\курсовая\neiro\neiro\obj\Debug\WorkerWindow.baml
+F:\курсовая\neiro\neiro\obj\Debug\AdminWindow.g.cs
+F:\курсовая\neiro\neiro\obj\Debug\ClientWindow.g.cs
+F:\курсовая\neiro\neiro\obj\Debug\CreateClientWindow.g.cs
+F:\курсовая\neiro\neiro\obj\Debug\MainWindow.g.cs
+F:\курсовая\neiro\neiro\obj\Debug\WorkerWindow.g.cs
+F:\курсовая\neiro\neiro\obj\Debug\App.g.cs
+F:\курсовая\neiro\neiro\obj\Debug\neiro_MarkupCompile.cache
+F:\курсовая\neiro\neiro\obj\Debug\neiro_MarkupCompile.lref
+F:\курсовая\neiro\neiro\obj\Debug\neiro.exe
+F:\курсовая\neiro\neiro\obj\Debug\neiro.pdb
+F:\курсовая\neiro\neiro\bin\Debug\neiro.exe.config
+F:\курсовая\neiro\neiro\bin\Debug\neiro.exe
+F:\курсовая\neiro\neiro\bin\Debug\neiro.pdb
+F:\курсовая\neiro\neiro\obj\Debug\MainWindow.baml
+F:\курсовая\neiro\neiro\obj\Debug\neiro.g.resources
+F:\курсовая\neiro\neiro\obj\Debug\neiro.Properties.Resources.resources
+F:\курсовая\neiro\neiro\obj\Debug\neiro.csproj.GenerateResource.cache
+F:\курсовая\neiro\neiro\obj\Debug\neiro.csproj.CoreCompileInputs.cache
+E:\курсовая\neiro\neiro\obj\Debug\neiro.csproj.AssemblyReference.cache
+E:\курсовая\neiro\neiro\obj\Debug\AdminWindow.baml
+E:\курсовая\neiro\neiro\obj\Debug\ClientWindow.baml
+E:\курсовая\neiro\neiro\obj\Debug\CreateClientWindow.baml
+E:\курсовая\neiro\neiro\obj\Debug\WorkerWindow.baml
+E:\курсовая\neiro\neiro\obj\Debug\AdminWindow.g.cs
+E:\курсовая\neiro\neiro\obj\Debug\ClientWindow.g.cs
+E:\курсовая\neiro\neiro\obj\Debug\CreateClientWindow.g.cs
+E:\курсовая\neiro\neiro\obj\Debug\MainWindow.g.cs
+E:\курсовая\neiro\neiro\obj\Debug\WorkerWindow.g.cs
+E:\курсовая\neiro\neiro\obj\Debug\App.g.cs
+E:\курсовая\neiro\neiro\obj\Debug\neiro_MarkupCompile.cache
+E:\курсовая\neiro\neiro\obj\Debug\neiro_MarkupCompile.lref
+E:\курсовая\neiro\neiro\obj\Debug\neiro.exe
+E:\курсовая\neiro\neiro\obj\Debug\neiro.pdb
+E:\курсовая\neiro\neiro\bin\Debug\neiro.exe.config
+E:\курсовая\neiro\neiro\bin\Debug\neiro.exe
+E:\курсовая\neiro\neiro\bin\Debug\neiro.pdb
+E:\курсовая\neiro\neiro\obj\Debug\ClientDetailsWindow.baml
+E:\курсовая\neiro\neiro\obj\Debug\ClientDetailsWindow.g.cs
+E:\курсовая\neiro\neiro\obj\Debug\MainWindow.baml
+E:\курсовая\neiro\neiro\obj\Debug\neiro.g.resources
+E:\курсовая\neiro\neiro\obj\Debug\neiro.Properties.Resources.resources
+E:\курсовая\neiro\neiro\obj\Debug\neiro.csproj.GenerateResource.cache
+E:\курсовая\neiro\neiro\obj\Debug\neiro.csproj.CoreCompileInputs.cache
+F:\курсовая\neiro\neiro\obj\Debug\ClientDetailsWindow.baml
+F:\курсовая\neiro\neiro\obj\Debug\ClientDetailsWindow.g.cs
+F:\курсовая\neiro\neiro\bin\Debug\QRCoder.dll
+F:\курсовая\neiro\neiro\bin\Debug\QRCoder.xml
+F:\курсовая\neiro\neiro\obj\Debug\neiro.csproj.Up2Date
+E:\курсовая\neiro\neiro\bin\Debug\QRCoder.dll
+E:\курсовая\neiro\neiro\bin\Debug\QRCoder.xml
+E:\курсовая\neiro\neiro\obj\Debug\neiro.csproj.SuggestedBindingRedirects.cache
+E:\курсовая\neiro\neiro\obj\Debug\neiro.csproj.CopyComplete
+F:\курсовая Худяков\neiro\neiro\bin\Debug\neiro.exe.config
+F:\курсовая Худяков\neiro\neiro\bin\Debug\neiro.exe
+F:\курсовая Худяков\neiro\neiro\bin\Debug\neiro.pdb
+F:\курсовая Худяков\neiro\neiro\bin\Debug\QRCoder.dll
+F:\курсовая Худяков\neiro\neiro\bin\Debug\QRCoder.xml
+F:\курсовая Худяков\neiro\neiro\obj\Debug\neiro.csproj.AssemblyReference.cache
+F:\курсовая Худяков\neiro\neiro\obj\Debug\AdminWindow.baml
+F:\курсовая Худяков\neiro\neiro\obj\Debug\ClientDetailsWindow.baml
+F:\курсовая Худяков\neiro\neiro\obj\Debug\ClientWindow.baml
+F:\курсовая Худяков\neiro\neiro\obj\Debug\CreateClientWindow.baml
+F:\курсовая Худяков\neiro\neiro\obj\Debug\WorkerWindow.baml
+F:\курсовая Худяков\neiro\neiro\obj\Debug\AdminWindow.g.cs
+F:\курсовая Худяков\neiro\neiro\obj\Debug\ClientDetailsWindow.g.cs
+F:\курсовая Худяков\neiro\neiro\obj\Debug\ClientWindow.g.cs
+F:\курсовая Худяков\neiro\neiro\obj\Debug\CreateClientWindow.g.cs
+F:\курсовая Худяков\neiro\neiro\obj\Debug\MainWindow.g.cs
+F:\курсовая Худяков\neiro\neiro\obj\Debug\WorkerWindow.g.cs
+F:\курсовая Худяков\neiro\neiro\obj\Debug\App.g.cs
+F:\курсовая Худяков\neiro\neiro\obj\Debug\neiro_MarkupCompile.cache
+F:\курсовая Худяков\neiro\neiro\obj\Debug\neiro_MarkupCompile.lref
+F:\курсовая Худяков\neiro\neiro\obj\Debug\MainWindow.baml
+F:\курсовая Худяков\neiro\neiro\obj\Debug\neiro.g.resources
+F:\курсовая Худяков\neiro\neiro\obj\Debug\neiro.Properties.Resources.resources
+F:\курсовая Худяков\neiro\neiro\obj\Debug\neiro.csproj.GenerateResource.cache
+F:\курсовая Худяков\neiro\neiro\obj\Debug\neiro.csproj.CoreCompileInputs.cache
+F:\курсовая Худяков\neiro\neiro\obj\Debug\neiro.csproj.Up2Date
+F:\курсовая Худяков\neiro\neiro\obj\Debug\neiro.exe
+F:\курсовая Худяков\neiro\neiro\obj\Debug\neiro.pdb
